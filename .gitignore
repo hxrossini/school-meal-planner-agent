@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Extra env files (keep .env.example tracked)
+.env.*
+!.env.example
+
+# Local runtime state and ADK artifacts
+*.db
+*.sqlite3
+data/
+.adk/
+
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+
+# OS
+.DS_Store
