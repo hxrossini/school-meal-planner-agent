@@ -14,7 +14,7 @@ _SCHOOL_RE = re.compile(
     r"(?:Elementary|Middle|High|Prep|Charter)\s+School\b"
 )
 _CHILD_NAME_INTRO_RE = re.compile(
-    r"\b(?:my\s+(?:\d{1,2}-year-old\s+)?(?:son|daughter|kid|child)\s+)"
+    r"\b(?:[Mm]y\s+(?:\d{1,2}-year-old\s+(?:(?:son|daughter|kid|child)\s+)?|(?:son|daughter|kid|child)\s+))"
     r"([A-Z][a-z]+)\b"
 )
 _LOCATION_RE = re.compile(

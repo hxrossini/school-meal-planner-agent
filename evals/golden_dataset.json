@@ -1,0 +1,57 @@
+[
+  {
+    "id": "condiment_ban_mayo",
+    "type": "policy",
+    "previous_meals": [],
+    "allergies": [],
+    "expect_valid": false,
+    "expected_violation_substring": "mayonnaise",
+    "plan": {
+      "week_id": "2026-W52",
+      "meals": [
+        {"day": "Monday", "main_meal": "Turkey Sandwich", "fruit": "Apple", "ingredients": ["bread", "turkey", "mayonnaise"], "uses_pantry_items": []},
+        {"day": "Tuesday", "main_meal": "Pasta Salad", "fruit": "Grapes", "ingredients": ["pasta", "olive oil"], "uses_pantry_items": []},
+        {"day": "Wednesday", "main_meal": "Chicken Wrap", "fruit": "Banana", "ingredients": ["tortilla", "chicken"], "uses_pantry_items": []},
+        {"day": "Thursday", "main_meal": "Rice Bowl", "fruit": "Orange", "ingredients": ["rice", "beans"], "uses_pantry_items": []},
+        {"day": "Friday", "main_meal": "Cheese Quesadilla", "fruit": "Pear", "ingredients": ["tortilla", "cheddar"], "uses_pantry_items": []}
+      ]
+    }
+  },
+  {
+    "id": "no_repeat_previous_week",
+    "type": "policy",
+    "previous_meals": ["Pasta Salad"],
+    "allergies": [],
+    "expect_valid": false,
+    "expected_violation_substring": "repeats a meal",
+    "plan": {
+      "week_id": "2026-W52",
+      "meals": [
+        {"day": "Monday", "main_meal": "Turkey Sandwich", "fruit": "Apple", "ingredients": ["bread", "turkey"], "uses_pantry_items": []},
+        {"day": "Tuesday", "main_meal": "Pasta Salad", "fruit": "Grapes", "ingredients": ["pasta", "olive oil"], "uses_pantry_items": []},
+        {"day": "Wednesday", "main_meal": "Chicken Wrap", "fruit": "Banana", "ingredients": ["tortilla", "chicken"], "uses_pantry_items": []},
+        {"day": "Thursday", "main_meal": "Rice Bowl", "fruit": "Orange", "ingredients": ["rice", "beans"], "uses_pantry_items": []},
+        {"day": "Friday", "main_meal": "Cheese Quesadilla", "fruit": "Pear", "ingredients": ["tortilla", "cheddar"], "uses_pantry_items": []}
+      ]
+    }
+  },
+  {
+    "id": "pantry_prioritization_diff",
+    "type": "pantry_diff",
+    "pantry_items": ["spinach", "pasta", "cheddar"],
+    "planned_ingredients": ["spinach", "pasta", "cheddar", "turkey", "grapes"],
+    "expected_missing": ["grapes", "turkey"]
+  },
+  {
+    "id": "empty_pantry_hitl",
+    "type": "empty_pantry",
+    "raw_input": "",
+    "expected_status": "empty_needs_confirmation"
+  },
+  {
+    "id": "pii_redaction_check",
+    "type": "pii",
+    "input_text": "My 13-year-old Maya attends Lincoln Middle School at 450 Oak Avenue.",
+    "forbidden_substrings": ["Maya", "Lincoln Middle School", "450 Oak Avenue"]
+  }
+]
