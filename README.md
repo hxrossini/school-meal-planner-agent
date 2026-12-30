@@ -7,7 +7,7 @@ A synthetic, multi-agent **ADK-Python** concierge that automates weekly Monday�
 - **`coordinator_agent`** (`gemini-4-hydrogen`) — Orchestrates the workflow and HITL pauses.
 - **`pantry_inventory_agent`** (`gemini-4-hydrogen`) — Normalizes messy pantry input and deterministically diffs missing ingredients.
 - **`kids_agent`** (`gemini-4-hydrogen`) — Reads and asynchronously updates anonymized kid profiles (`kid_profile_1`).
-- **`weekly_meal_planner_agent`** (`gemini-4-neon`) — Solves the 5-day planning constraints (variety, expiring items, no repeats from last week).
+- **`weekly_meal_planner_agent`** (`gemini-helium`) — Solves the 5-day planning constraints (variety, expiring items, no repeats from last week).
 - **`validator_agent`** (`gemini-4-hydrogen`) — Enforces school safety rules (blocks mayonnaise, mayo, mustard, ketchup, allergens, and repeats).
 
 ## Key Capabilities

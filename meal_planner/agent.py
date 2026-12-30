@@ -31,7 +31,7 @@ init_tracing()
 
 pantry_inventory_agent = LlmAgent(
     name="pantry_inventory_agent",
-    model="gemini-4-hydrogen",
+    model="gemini-3.5-flash",
     description=(
         "Parses messy user fridge/pantry inventory and deterministically generates "
         "the missing-ingredients grocery list."
@@ -42,7 +42,7 @@ pantry_inventory_agent = LlmAgent(
 
 kids_agent = LlmAgent(
     name="kids_agent",
-    model="gemini-4-hydrogen",
+    model="gemini-3.5-flash",
     description=(
         "Reads and asynchronously updates anonymized kid profiles (ages 10-15, "
         "allergies, likes, dislikes)."
@@ -53,7 +53,7 @@ kids_agent = LlmAgent(
 
 weekly_meal_planner_agent = LlmAgent(
     name="weekly_meal_planner_agent",
-    model="gemini-4-neon",
+    model="gemini-helium",
     description=(
         "Solves the 5-day Monday-Friday school meal planning constraint problem, "
         "requests HITL approval, and saves approved plans."
@@ -68,7 +68,7 @@ weekly_meal_planner_agent = LlmAgent(
 
 validator_agent = LlmAgent(
     name="validator_agent",
-    model="gemini-4-hydrogen",
+    model="gemini-3.5-flash",
     description=(
         "Validates draft weekly meal plans against school condiment bans, "
         "allergies, and no-repeat policies."
@@ -79,7 +79,7 @@ validator_agent = LlmAgent(
 
 coordinator_agent = LlmAgent(
     name="coordinator_agent",
-    model="gemini-4-hydrogen",
+    model="gemini-3.5-flash",
     description=(
         "Root coordinator that routes between pantry, kids profile, weekly "
         "meal planner, and school policy validator sub-agents."
