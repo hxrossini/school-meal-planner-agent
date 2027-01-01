@@ -46,3 +46,15 @@ make test
 make eval
 make tf-validate
 ```
+
+## Infrastructure as Code (Terraform)
+
+Provision the GCP resources (APIs, Service Account, Secret Manager, and Cloud Run):
+
+```bash
+cd terraform
+cp terraform.tfvars.example terraform.tfvars
+terraform init
+terraform plan
+terraform apply
+```
