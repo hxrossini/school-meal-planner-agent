@@ -25,9 +25,13 @@ jobs:
         run: ruff check .
 
       - name: Run unit tests
+        env:
+          GOOGLE_API_KEY: "dummy-key-for-ci"
         run: pytest -v
 
       - name: Run golden-dataset evaluations
+        env:
+          GOOGLE_API_KEY: "dummy-key-for-ci"
         run: python3 evals/run_evals.py
 
   terraform-validate:
